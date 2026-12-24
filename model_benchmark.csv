@@ -1,0 +1,4 @@
+model,size_mb,params,avg_inference_ms
+custom_cnn,1.32,110276,179.39
+mobilenetv2,9.25,2263108,164.9
+efficientnetb0,16.33,4054695,167.77
