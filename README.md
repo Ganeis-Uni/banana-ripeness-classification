@@ -3,7 +3,8 @@
 A deep learning image classification project comparing three models (**Custom CNN**, **MobileNetV2**, and **EfficientNetB0**) to classify bananas into four ripeness stages: `overripe`, `ripe`, `rotten`, and `unripe`. The best-performing model (**EfficientNetB0**) is deployed as a live Streamlit web dashboard for real-time inference.
 
 ## Live Demo
-- **Streamlit Dashboard:** [Paste your .streamlit.app URL here]
+- **Streamlit Dashboard:** ## Live Demo
+- **Streamlit Dashboard:** (https://banana-ripeness-classification-8q2o3ajrliybdzvzvn79q5.streamlit.app/~/+/#banana-ripeness-classification-dashboard)
 
 ## Results Summary (562 Test Images)
 
